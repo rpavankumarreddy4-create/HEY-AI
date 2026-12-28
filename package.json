@@ -1,0 +1,1 @@
+{"name":"hey-ai","private":true,"scripts":{"start":"node server.mjs","test":"node --test test.mjs"},"engines":{"node":">=22"}}
